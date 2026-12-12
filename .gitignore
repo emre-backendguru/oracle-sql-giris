@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+# build outputs (rebuilt by tools/)
+slides/slides.html
+docs/cheatsheet.html
+docs/on-hazirlik-rehberi.html
+instructor/*.html

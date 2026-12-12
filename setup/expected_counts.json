@@ -1,0 +1,9 @@
+{
+  "customers": 300,
+  "merchants": 60,
+  "accounts": 450,
+  "cards": 350,
+  "transactions": 8000,
+  "loans": 120,
+  "fx_rates": 1095
+}

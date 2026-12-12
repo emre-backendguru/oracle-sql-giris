@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" data-generator="fireworks-tech-graph" data-schema-version="1" data-text-metrics="heuristic-v1" data-style-id="2" data-visual-theme="Dark Terminal" data-diagram-type="architecture" data-motion-scene="" data-semantic-profile="generic" data-semantic-valid="true" data-quality-profile="standard" data-max-bends-per-edge="12" data-max-total-bends="100" data-max-route-stretch="5.0" data-max-bridged-crossings="8" data-min-node-gap="0.0" data-min-container-gutter="0.0" data-min-label-clearance="2.0" data-min-segment-length="0.0">
+  <defs>
+    <marker id="arrowA" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#a855f7"/>
+    </marker>
+    <marker id="arrowB" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#22c55e"/>
+    </marker>
+    <marker id="arrowC" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrowE" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#fb7185"/>
+    </marker>
+    <marker id="arrowF" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#f59e0b"/>
+    </marker>
+    <marker id="arrowG" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#f97316"/>
+    </marker>
+    <marker id="arrowH" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#94a3b8"/>
+    </marker>
+    <linearGradient id="terminalGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f0f1a"/>
+      <stop offset="100%" stop-color="#1a1a2e"/>
+    </linearGradient>
+    <filter id="glowBlue" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="0" stdDeviation="5" flood-color="#3b82f6" flood-opacity="0.65"/>
+    </filter>
+    <filter id="glowPurple" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="0" stdDeviation="5" flood-color="#a855f7" flood-opacity="0.72"/>
+    </filter>
+    <filter id="glowGreen" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="0" stdDeviation="5" flood-color="#22c55e" flood-opacity="0.62"/>
+    </filter>
+    <filter id="glowOrange" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="0" stdDeviation="5" flood-color="#f97316" flood-opacity="0.62"/>
+    </filter>
+    <style>
+    text { font-family: 'Cascadia Code', monospace; }
+    .title { font-size: 30px; font-weight: 700; fill: #e2e8f0; }
+    .subtitle { font-size: 14px; font-weight: 500; fill: #94a3b8; }
+    .section { font-size: 13px; font-weight: 700; fill: #38bdf8; letter-spacing: 1.4px; }
+    .section-sub { font-size: 12px; font-weight: 500; fill: #94a3b8; }
+    .node-title { font-weight: 700; fill: #e2e8f0; }
+    .node-sub { font-weight: 500; fill: #94a3b8; }
+    .node-type { font-size: 12px; font-weight: 700; fill: #94a3b8; letter-spacing: 0.08em; }
+    .arrow-label { font-size: 12px; font-weight: 600; fill: #cbd5e1; }
+    .legend { font-size: 12px; font-weight: 500; fill: #94a3b8; }
+    .footnote { font-size: 12px; font-weight: 500; fill: #94a3b8; }
+    .metric-label { font-size: 8.5px; font-weight: 700; fill: #94a3b8; text-transform: uppercase; }
+    .metric-value { font-size: 9.5px; font-weight: 700; fill: #e2e8f0; }
+    </style>
+  </defs>
+  <rect data-graph-role="background" width="960.0" height="540.0" fill="url(#terminalGradient)"/>
+  <circle cx="20.0" cy="20" r="5.5" fill="#ef4444"/>
+  <circle cx="38.0" cy="20" r="5.5" fill="#f59e0b"/>
+  <circle cx="56.0" cy="20" r="5.5" fill="#10b981"/>
+  <text x="480.0" y="24" text-anchor="middle" font-size="11.0" font-weight="600" fill="#94a3b8">KAGGLE → FREESQL</text>
+  <text x="932.0" y="24" text-anchor="end" font-size="11.0" font-weight="600" fill="#94a3b8">ORACLE SQL'E GİRİŞ</text>
+  <text x="480.0" y="56" text-anchor="middle" class="title">Eğitim ortamı</text>
+  <text x="480.0" y="82" text-anchor="middle" class="subtitle">Her katılımcı kendi Oracle şemasında çalışır; kurulum gerekmez</text>
+  <g id="browser-side" data-graph-role="container" data-container-id="browser-side" data-semantic-role="boundary" data-graph-bounds="40,130,290,460">
+  <rect data-graph-role="container" x="40.0" y="130.0" width="250.0" height="330.0" rx="16.0" fill="rgba(15,23,42,0.28)" stroke="#334155" stroke-width="1.4" stroke-dasharray="7 6"/>
+  <text x="58.0" y="154.0" class="section">KATILIMCI</text>
+    <rect id="browser-side-header" data-graph-role="reserved" data-reserved-kind="container-header" x="48" y="136" width="90.84" height="30" fill="none" stroke="none"/>
+  </g>
+  <g id="cloud-side" data-graph-role="container" data-container-id="cloud-side" data-semantic-role="boundary" data-graph-bounds="330,130,920,460">
+  <rect data-graph-role="container" x="330.0" y="130.0" width="590.0" height="330.0" rx="16.0" fill="rgba(15,23,42,0.28)" stroke="#334155" stroke-width="1.4" stroke-dasharray="7 6"/>
+  <text x="348.0" y="154.0" class="section">BULUT</text>
+    <rect id="cloud-side-header" data-graph-role="reserved" data-reserved-kind="container-header" x="338" y="136" width="67.7" height="30" fill="none" stroke="none"/>
+  </g>
+  <path id="open" data-graph-role="edge" data-edge-id="open" data-source="browser" data-target="kaggle" data-edge-kind="flow" data-topic-id="" data-flow="control" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="0" data-route-stretch="1.0" data-bridges="" d="M 260,230 L 370,230" fill="none" stroke="#a855f7" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowA)"/>
+  <path id="connect" data-graph-role="edge" data-edge-id="connect" data-source="kaggle" data-target="freesql" data-edge-kind="flow" data-topic-id="" data-flow="data" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="0" data-route-stretch="1.0" data-bridges="" d="M 580,230 L 680,230" fill="none" stroke="#fb7185" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowE)"/>
+  <path id="fallback" data-graph-role="edge" data-edge-id="fallback" data-source="browser" data-target="worksheet" data-edge-kind="flow" data-topic-id="" data-flow="feedback" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="1" data-route-stretch="1.0" data-bridges="" d="M 165,260 L 165,390 L 370,390" fill="none" stroke="#f97316" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowG)"/>
+  <path id="fallback-db" data-graph-role="edge" data-edge-id="fallback-db" data-source="worksheet" data-target="freesql" data-edge-kind="flow" data-topic-id="" data-flow="feedback" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="1" data-route-stretch="1.0" data-bridges="" d="M 580,390 L 785,390 L 785,260" fill="none" stroke="#f97316" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowG)"/>
+  <g id="node-browser" data-graph-role="node" data-node-id="browser" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="70,200,260,260">
+  <rect x="70.0" y="200.0" width="190.0" height="60.0" rx="10.0" fill="#0f172a" stroke="#94a3b8" stroke-width="1.8"/>
+  <text data-text-role="title" data-full-text="Tarayıcı" data-text-max-width="166.0" x="165.0" y="230.0" text-anchor="middle" class="node-title" font-size="18">Tarayıcı</text>
+  <text data-text-role="subtitle" data-full-text="kurulum yok" data-text-max-width="166.0" x="165.0" y="252.0" text-anchor="middle" class="node-sub" font-size="12">kurulum yok</text>
+  </g>
+  <g id="node-kaggle" data-graph-role="node" data-node-id="kaggle" data-semantic-role="double_rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="370,200,580,260">
+  <rect x="370.0" y="200.0" width="210.0" height="60.0" rx="10.0" fill="#111827" stroke="#6366f1" stroke-width="2.0" filter="url(#glowPurple)"/>
+  <rect x="376.0" y="206.0" width="198.0" height="48.0" rx="7.0" fill="none" stroke="#6366f1" stroke-width="1.2" opacity="0.65"/>
+  <text data-text-role="title" data-full-text="Kaggle notebook" data-text-max-width="178.0" x="475.0" y="230.0" text-anchor="middle" class="node-title" font-size="18">Kaggle notebook</text>
+  <text data-text-role="subtitle" data-full-text="%%sql hücreleri" data-text-max-width="178.0" x="475.0" y="252.0" text-anchor="middle" class="node-sub" font-size="12">%%sql hücreleri</text>
+  </g>
+  <g id="node-freesql" data-graph-role="node" data-node-id="freesql" data-semantic-role="double_rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="680,200,890,260">
+  <rect x="680.0" y="200.0" width="210.0" height="60.0" rx="10.0" fill="#0f172a" stroke="#10b981" stroke-width="2.0" filter="url(#glowGreen)"/>
+  <rect x="686.0" y="206.0" width="198.0" height="48.0" rx="7.0" fill="none" stroke="#10b981" stroke-width="1.2" opacity="0.65"/>
+  <text data-text-role="title" data-full-text="FreeSQL şeması" data-text-max-width="178.0" x="785.0" y="230.0" text-anchor="middle" class="node-title" font-size="18">FreeSQL şeması</text>
+  <text data-text-role="subtitle" data-full-text="Oracle 26ai · kişiye özel" data-text-max-width="178.0" x="785.0" y="252.0" text-anchor="middle" class="node-sub" font-size="12">Oracle 26ai · kişiye özel</text>
+  </g>
+  <g id="node-worksheet" data-graph-role="node" data-node-id="worksheet" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="370,360,580,420">
+  <rect x="370.0" y="360.0" width="210.0" height="60.0" rx="10.0" fill="#111827" stroke="#f59e0b" stroke-width="1.8"/>
+  <text data-text-role="title" data-full-text="FreeSQL çalışma alanı" data-text-max-width="186.0" x="475.0" y="390.0" text-anchor="middle" class="node-title" font-size="15.34">FreeSQL çalışma alanı</text>
+  <text data-text-role="subtitle" data-full-text="yedek yol" data-text-max-width="186.0" x="475.0" y="412.0" text-anchor="middle" class="node-sub" font-size="12">yedek yol</text>
+  </g>
+  <g id="open-label" data-graph-role="label" data-owner="open" data-graph-bounds="294.08,199,335.92,219">
+  <rect x="294.08" y="199.0" width="41.839999999999996" height="20" rx="6" fill="#0f172a" opacity="0.92"/>
+  <text x="315.0" y="213.0" text-anchor="middle" class="arrow-label">açar</text>
+  </g>
+  <g id="connect-label" data-graph-role="label" data-owner="connect" data-graph-bounds="587.36,199,672.64,219">
+  <rect x="587.36" y="199.0" width="85.28" height="20" rx="6" fill="#0f172a" opacity="0.92"/>
+  <text x="630.0" y="213.0" text-anchor="middle" class="arrow-label">tcps · 2484</text>
+  </g>
+  <g id="fallback-label" data-graph-role="label" data-owner="fallback" data-graph-bounds="243.1,359,291.9,379">
+  <rect x="243.1" y="359.0" width="48.8" height="20" rx="6" fill="#0f172a" opacity="0.92"/>
+  <text x="267.5" y="373.0" text-anchor="middle" class="arrow-label">yedek</text>
+  </g>
+  <g id="fallback-db-label" data-graph-role="label" data-owner="fallback-db" data-graph-bounds="645.5,359,719.5,379">
+  <rect x="645.5" y="359.0" width="74.0" height="20" rx="6" fill="#0f172a" opacity="0.92"/>
+  <text x="682.5" y="373.0" text-anchor="middle" class="arrow-label">aynı şema</text>
+  </g>
+  <g id="footer" data-graph-role="reserved" data-graph-bounds="40,503,292,519">
+  <text x="40.0" y="515.0" class="footnote">backendguru.com · Oracle SQL'e Giriş</text>
+  </g>
+</svg>
