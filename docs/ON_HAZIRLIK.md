@@ -38,7 +38,7 @@ FreeSQL, Oracle'ın ücretsiz sunduğu bir veritabanı hizmeti. Her hesaba kişi
 
 ## 3. Kurulum notebook'unu çalıştırın
 
-1. Size gönderilen **00_setup** notebook bağlantısını açın: <https://www.kaggle.com/code/emreakisdev/kurulum-oracle-sql-e-giri-e-itimi>
+1. Kurulum notebook'unu açın: [Kurulum: Oracle SQL'e Giriş Eğitimi](https://www.kaggle.com/code/emreakisdev/kurulum-oracle-sql-e-giri-e-itimi)
 2. Sağ üstteki **Copy & Edit** düğmesine tıklayın. Böylece notebook'un size ait bir kopyası açılır.
 3. Sağ panelde **Session options** bölümünü açın ve **Internet** ayarını açık konuma getirin.
 4. Üst menüden **Run → Run all** ile bütün hücreleri çalıştırın.
@@ -63,6 +63,7 @@ FreeSQL, Oracle'ın ücretsiz sunduğu bir veritabanı hizmeti. Her hesaba kişi
 
 - Eğitimden 10 dakika önce bağlantıya katılın.
 - Kaggle'da oturumunuzun açık olduğundan emin olun.
+- Eğitimden önce eğitim notebook'unu açın: [Oracle SQL'e Giriş — Eğitim Notebook'u](https://www.kaggle.com/code/emreakisdev/oracle-sql-e-giri-e-itim-notebook-u). **Copy & Edit** ile kendi kopyanızı oluşturun ve sağ panelden **Internet** ayarını açın.
 - FreeSQL kullanıcı adınız ve şifreniz yanınızda olsun.
 - İkinci bir ekranınız varsa bir ekranda eğitim yayınını, diğerinde notebook'u açmanız işinizi kolaylaştırır.
 
