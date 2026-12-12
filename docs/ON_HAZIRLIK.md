@@ -38,7 +38,7 @@ FreeSQL, Oracle'ın ücretsiz sunduğu bir veritabanı hizmeti. Her hesaba kişi
 
 ## 3. Kurulum notebook'unu çalıştırın
 
-1. Size gönderilen **00_setup** notebook bağlantısını açın: `<KAGGLE_00_SETUP_BAĞLANTISI>`
+1. Size gönderilen **00_setup** notebook bağlantısını açın: <https://www.kaggle.com/code/emreakisdev/kurulum-oracle-sql-e-giri-e-itimi>
 2. Sağ üstteki **Copy & Edit** düğmesine tıklayın. Böylece notebook'un size ait bir kopyası açılır.
 3. Sağ panelde **Session options** bölümünü açın ve **Internet** ayarını açık konuma getirin.
 4. Üst menüden **Run → Run all** ile bütün hücreleri çalıştırın.
@@ -46,7 +46,7 @@ FreeSQL, Oracle'ın ücretsiz sunduğu bir veritabanı hizmeti. Her hesaba kişi
 6. Kurulum birkaç dakika sürer: tablolar oluşturulur, örnek veriler yüklenir ve kontrol edilir.
 7. En sonda **🎉 Hazırsınız!** mesajını görmelisiniz.
 
-**Bu mesajın ve üstündeki tablo sayılarının ekran görüntüsünü** `<E-POSTA_ADRESİ>` adresine gönderin. Ekran görüntüsünde şifrenizin görünmediğinden emin olun.
+**Bu mesajın ve üstündeki tablo sayılarının ekran görüntüsünü** **akis@backendguru.com** adresine gönderin. Ekran görüntüsünde şifrenizin görünmediğinden emin olun.
 
 ## Sorun giderme
 
