@@ -1,6 +1,6 @@
 # Oracle SQL'e Giriş — Ön Hazırlık Rehberi
 
-**Eğitim:** 28 Aralık 2026, Pazartesi · 10:00–13:00 ve 14:00–17:00 (Türkiye saati), çevrim içi  
+**Eğitim:** 28 Aralık 2026, Pazartesi · 09:00–12:00 ve 13:00–16:30 (Türkiye saati), çevrim içi  
 **Ön hazırlığın son günü:** 23 Aralık 2026, Çarşamba  
 **Süre:** yaklaşık 20 dakika
 
